@@ -117,7 +117,9 @@ def funcion_auxiliar(registros):
     
     return diccionario2
 
-print(pais_mas_representado_por_distrito(lector))
+
+print(barrio_mas_multicultural(lector))
+
 
 
       
